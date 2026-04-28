@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Assignment Ch 9-11</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background: #f5f5f5; }
+        .question { background: white; padding: 15px; margin: 15px 0; border-radius: 8px; box-shadow: 0 2px 5px #ccc; }
+        h3 { margin-top: 0; color: #1e40af; }
+        input, button { padding: 8px; margin: 5px 0; }
+        button { background: #2563eb; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        button:hover { background: #1d4ed8; }
+        #result { font-weight: bold; margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <h1>JavaScript Assignment Chapters 9-11</h1>
+
+    <!-- Q1: City Name Check -->
+    <div class="question">
+        <h3>Q1: City Name Check</h3>
+        <input type="text" id="cityInput" placeholder="Enter city name">
+        <button onclick="checkCity()">Check</button>
+        <p id="q1Result"></p>
+    </div>
+
+    <!-- Q2: Gender Greeting -->
+    <div class="question">
+        <h3>Q2: Gender Greeting</h3>
+        <input type="text" id="genderInput" placeholder="Enter gender: male/female">
+        <button onclick="greetUser()">Greet</button>
+        <p id="q2Result"></p>
+    </div>
+
+    <!-- Q3: Traffic Signal -->
+    <div class="question">
+        <h3>Q3: Traffic Signal Message</h3>
+        <input type="text" id="signalInput" placeholder="Enter color: red/yellow/green">
+        <button onclick="checkSignal()">Check Signal</button>
+        <p id="q3Result"></p>
+    </div>
+
+    <!-- Q5: Secret Number Game -->
+    <div class="question">
+        <h3>Q5: Guess the Secret Number</h3>
+        <input type="number" id="guessInput" placeholder="Guess 1-10">
+        <button onclick="guessNumber()">Guess</button>
+        <p id="q5Result"></p>
+    </div>
+
+    <!-- Q6: Number Divisible by 3 -->
+    <div class="question">
+        <h3>Q6: Check if Divisible by 3</h3>
+        <input type="number" id="div3Input" placeholder="Enter a number">
+        <button onclick="checkDivBy3()">Check</button>
+        <p id="q6Result"></p>
+    </div>
+
+    <!-- Q8: Even or Odd -->
+    <div class="question">
+        <h3>Q8: Even or Odd Checker</h3>
+        <input type="number" id="evenOddInput" placeholder="Enter a number">
+        <button onclick="checkEvenOdd()">Check</button>
+        <p id="q8Result"></p>
+    </div>
+
+    <!-- Q9: Weather Message -->
+    <div class="question">
+        <h3>Q9: Weather Message</h3>
+        <input type="number" id="tempInput" placeholder="Enter temperature">
+        <button onclick="checkWeather()">Check Weather</button>
+        <p id="q9Result"></p>
+    </div>
+
+    <!-- Q10: Simple Calculator -->
+    <div class="question">
+        <h3>Q10: Simple Calculator</h3>
+        <input type="number" id="num1" placeholder="First number">
+        <input type="number" id="num2" placeholder="Second number">
+        <input type="text" id="operator" placeholder="Operator + - * / %">
+        <button onclick="calculate()">Calculate</button>
+        <p id="q10Result"></p>
+    </div>
+
+    <!-- Q11: Grade Calculator based on Percentage -->
+    <div class="question">
+        <h3>Q11: Grade Calculator</h3>
+        <input type="number" id="percentInput" placeholder="Enter percentage">
+        <button onclick="calcGrade()">Get Grade</button>
+        <p id="q11Result"></p>
+    </div>
+
+
+
+    <h2>JavaScript Assignment (Ch 12-13)</h2>
+
+
+<button onclick="compareNumbers()">Compare Numbers</button><br><br>
+<button onclick="checkNumber()">Positive / Negative</button><br><br>
+<button onclick="checkVowel()">Check Vowel</button><br><br>
+<button onclick="checkPassword()">Password Check</button><br><br>
+
+
+
+    <script src="./app.js"></script>
+</body>
+</html>
